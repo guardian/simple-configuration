@@ -3,7 +3,7 @@ import sbtversionpolicy.withsbtrelease.ReleaseVersion
 
 name := "simple-configuration"
 
-val awsSdkVersion = "2.55.16"
+val awsSdkVersion = "2.59.13"
 
 scalaVersion := "2.13.18"
 
